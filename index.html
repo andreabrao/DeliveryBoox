@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Boox Delivery | Pedidos online</title>
+    <meta name="description" content="Uma loja de delivery personalizável para receber pedidos online." />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#f44336" />
+    <meta name="author" content="Boox Delivery" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Boox Delivery" />
+    <meta property="og:title" content="Boox Delivery | Pedidos online" />
+    <meta property="og:description" content="Configure sua loja e receba pedidos online." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Boox Delivery | Pedidos online" />
+    <meta name="twitter:description" content="Configure sua loja e receba pedidos online." />
+    <link rel="icon" type="image/svg+xml" href="./assets/brand/boox-placeholder.svg" />
+    <link rel="apple-touch-icon" href="./assets/brand/boox-placeholder.svg" />
+    <link rel="stylesheet" href="./styles.css?v=boox-clean-20260813" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "OnlineStore",
+        "name": "Boox Delivery",
+        "description": "Uma loja de delivery personalizável para receber pedidos online."
+      }
+    </script>
+  </head>
+  <body>
+    <header class="topbar">
+      <button class="brand" type="button" data-route="store" aria-label="Ir para a loja">
+        <span class="brand-logo-wrap header-brand-logo" aria-hidden="true"><span class="brand-mark">B</span></span>
+        <span class="brand-copy"><strong>Boox Delivery</strong><small>Sua loja online</small></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <button type="button" data-route="store">Cardápio</button>
+        <button type="button" data-route="customer">Meus pedidos</button>
+      </nav>
+
+      <div class="top-actions">
+        <button class="ghost-button cart-button" type="button" data-action="open-cart">Carrinho <span id="cartCount" class="counter">0</span></button>
+        <button id="authButton" class="primary-button small" type="button" data-action="open-login">Entrar</button>
+      </div>
+    </header>
+
+    <main id="app">
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-copy"><p class="eyebrow">Boox Delivery</p><h1>Sua loja será configurada em instantes.</h1></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" aria-label="Rodapé Boox Delivery">
+      <div class="footer-inner">
+        <div class="footer-main">
+          <section class="footer-brand-block" aria-label="Boox Delivery">
+            <div class="footer-brand"><span class="brand-logo-wrap footer-logo" aria-hidden="true"><span class="brand-mark">B</span></span><div><strong>Boox Delivery</strong><span>Pedidos online, do seu jeito.</span></div></div>
+            <p>Configure os produtos, a operação e os canais de atendimento no painel.</p>
+            <div class="footer-payment" aria-label="Formas de pagamento"><small>Formas de pagamento</small><div><b>PIX</b><b>Cartão</b><b>Dinheiro</b></div></div>
+          </section>
+
+          <nav class="footer-column" aria-label="Navegação da loja">
+            <h2>Loja</h2><button type="button" data-route="store">Cardápio</button><button type="button" data-action="open-cart">Minha sacola</button><button type="button" data-route="customer">Meus pedidos</button>
+          </nav>
+
+          <section class="footer-column" aria-labelledby="footerServiceTitle">
+            <h2 id="footerServiceTitle">Atendimento</h2><a data-footer-whatsapp href="#">Falar no WhatsApp <span aria-hidden="true">↗</span></a><span>Configure o horário de atendimento</span><span>Configure entrega e retirada</span>
+          </section>
+
+          <section class="footer-column" aria-labelledby="footerInfoTitle">
+            <h2 id="footerInfoTitle">Informações</h2><span>Endereço a configurar</span><span>Taxas de entrega a configurar</span><button type="button" data-route="admin">Área da equipe</button>
+          </section>
+
+          <section class="footer-column footer-social" aria-labelledby="footerSocialTitle">
+            <h2 id="footerSocialTitle">Acompanhe</h2><p>Adicione os canais da sua loja pelo painel.</p><a class="footer-instagram" data-footer-instagram href="#">Instagram <span aria-hidden="true">↗</span></a>
+          </section>
+        </div>
+        <div class="footer-bottom"><span>© 2026 Boox Delivery. Todos os direitos reservados.</span><span>Uma plataforma para sua loja.</span></div>
+      </div>
+    </footer>
+
+    <aside id="cartDrawer" class="cart-drawer" aria-label="Carrinho" aria-hidden="true"><div class="cart-panel"><div class="panel-head"><div><p class="eyebrow">Pedido</p><h2>Carrinho</h2></div><button class="icon-button" type="button" data-action="close-cart" aria-label="Fechar carrinho">x</button></div><div id="cartContent" class="cart-content"></div></div></aside>
+
+    <button id="assistantLauncher" class="assistant-launcher" type="button" data-action="open-assistant" aria-controls="aiAssistant" aria-expanded="false"><span class="assistant-launcher-mark" aria-hidden="true">IA</span><span><strong>Posso ajudar?</strong><small>Tire uma dúvida sobre a loja</small></span></button>
+    <aside id="aiAssistant" class="ai-assistant" aria-label="Assistente virtual da Boox" aria-hidden="true"><div class="assistant-panel" role="dialog" aria-modal="false" aria-labelledby="assistantTitle"><header class="assistant-head"><span class="assistant-avatar" aria-hidden="true">IA</span><div><div class="assistant-title-line"><h2 id="assistantTitle">Assistente Boox</h2><span>online</span></div><p>Assistente virtual da loja</p></div><button class="assistant-close" type="button" data-action="close-assistant" aria-label="Fechar assistente">×</button></header><div class="assistant-trust"><span aria-hidden="true">✦</span> IA conectada ao cardápio e às informações da loja</div><div id="assistantMessages" class="assistant-messages" aria-live="polite" aria-relevant="additions"></div><div id="assistantSuggestions" class="assistant-suggestions" aria-label="Perguntas sugeridas"></div><form id="assistantForm" class="assistant-form" data-form="assistant"><label class="sr-only" for="assistantInput">Escreva sua pergunta</label><textarea id="assistantInput" name="message" rows="1" maxlength="700" placeholder="Ex.: quais produtos estão disponíveis?" required></textarea><button type="submit" aria-label="Enviar mensagem">Enviar</button></form><footer class="assistant-foot"><span>A IA pode se enganar. Confirme informações importantes com a equipe.</span><a data-assistant-whatsapp href="#">Falar com uma pessoa</a></footer></div></aside>
+
+    <div id="modalRoot"></div><div id="toastRoot" class="toast-root" aria-live="polite"></div>
+    <script src="./app.js?v=boox-clean-20260813" defer></script>
+  </body>
+</html>

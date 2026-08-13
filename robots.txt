@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Defina o domínio público antes de enviar o sitemap aos mecanismos de busca.
